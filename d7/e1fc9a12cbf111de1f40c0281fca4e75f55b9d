@@ -1,0 +1,19 @@
+.env
+  s_c87a63a364905b::t_cbe99ec770e53b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.9",
+  "base_commit_sha": "d7e1fc9a12cbf111de1f40c0281fca4e75f55b9d",
+  "prompts": {},
+  "sessions": {
+    "s_c87a63a364905b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a00a42f-c815-4cc5-b7bb-e76519c843b2",
+        "model": "default"
+      },
+      "human_author": "TCMBEYATLI <muhammed.beyatli@turkcell.com.tr>"
+    }
+  }
+}
